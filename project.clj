@@ -1,4 +1,4 @@
-(defproject org.intermine/im-tables "0.15.0"
+(defproject org.intermine/im-tables "0.16.0"
   :licence "LGPL-2.1-only"
   :description "ClojureScript library to display and manipulate InterMine query results on a webpage"
   :url "http://www.intermine.org"
@@ -6,6 +6,7 @@
                  [org.clojure/clojurescript "1.10.520"]
                  [org.clojure/core.async "1.1.587"]
                  [re-frame "0.12.0"]
+                 [day8.re-frame/undo "0.3.3"]
                  [reagent "0.10.0"]
                  [cljsjs/react-transition-group "1.2.0-0"
                   :exclusions [cljsjs/react cljsjs/react-dom]]

@@ -1,8 +1,6 @@
 (ns im-tables.events
   (:require [re-frame.core :as re-frame :refer [reg-event-db reg-event-fx dispatch]]
-    ;[day8.re-frame.undo :as undo :refer [undoable]]
-            [joshkh.undo :as undo :refer [undoable]]
-    ;[joshkh.re-frame.undo :as undo :refer [undoable]]
+            [day8.re-frame.undo :as undo :refer [undoable]]
             [im-tables.db :as db]
             [im-tables.effects]
             [im-tables.interceptors :refer [sandbox]]
@@ -22,7 +20,7 @@
             [im-tables.utils :refer [response->error constraints->logic clean-derived-query rows->maps]]
             [im-tables.views.dashboard.save :refer [generate-dialog]]))
 
-(joshkh.undo/undo-config!
+(day8.re-frame.undo/undo-config!
   ; This function is used to only store certain parts
   ; of our app-db. We're specifically ignoring anything
   ; in the :cache or :response (query results) keys
