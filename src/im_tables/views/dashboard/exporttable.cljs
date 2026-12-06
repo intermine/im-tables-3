@@ -10,6 +10,7 @@
   {:tsv [:span [:i.fa.fa-file-excel-o] " Tab separated values"]
    :csv [:span [:i.fa.fa-file-excel-o] " Comma separated values"]
    :xml [:span [:i.fa.fa-code] " XML"]
+   :itemsxml [:span [:i.fa.fa-code] " Items XML"]
    :json [:span "{ } JSON"]
    :fasta [:span [:i.fa.fa-exchange] " FASTA sequence"]
    :gff3 [:span [:i.fa.fa-exchange] " GFF3 features"]
@@ -211,4 +212,3 @@
                 (dispatch [:exporttable/prepare-options loc])
                 (dispatch [:modal/open loc (export-menu loc)]))}
    [:i.fa.fa-download] " Export"])
-
